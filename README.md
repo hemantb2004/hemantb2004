@@ -47,7 +47,7 @@ IoT.
 
 -   **GitHub:**
     [@hemantb2004](https://github.com/hemantb2004)
--   **LinkedIn:** [hemantb2004](www.linkedin.com/in/hemantb2004)
+-   **LinkedIn:** [hemantb2004](https://linkedin.com/in/hemantb2004)
 
 ------------------------------------------------------------------------
 
